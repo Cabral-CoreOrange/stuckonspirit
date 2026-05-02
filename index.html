@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spirit Airlines Shut Down — Find Your Refund & Rebook Your Flight</title>
+  <meta name="description" content="Spirit Airlines permanently ceased operations May 2, 2026. Find out how to get your refund, which airlines have rescue fares on your route, and how to rebook fast.">
+  <meta property="og:title" content="Spirit Airlines Shut Down — Find Your Refund & Rebook">
+  <meta property="og:description" content="Spirit permanently ceased operations May 2, 2026. Get your refund path and find rescue fares on your route right now.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Spirit Airlines Shut Down — Find Your Refund & Rebook">
+  <meta name="twitter:description" content="Spirit permanently ceased operations May 2, 2026. Find out how to get your money back and rebook fast.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #0f0f0f;
+      --white: #fafafa;
+      --gray-100: #f2f2f0;
+      --gray-200: #e4e4e0;
+      --gray-400: #a8a8a4;
+      --gray-600: #6b6b67;
+      --gray-800: #2d2d2b;
+      --red: #c0392b;
+      --red-light: #fdf0ef;
+      --red-border: #e8b4b0;
+      --green: #1a6640;
+      --green-light: #edf7f1;
+      --green-border: #a8d5bc;
+      --amber: #854f0b;
+      --amber-light: #fdf5e6;
+      --amber-border: #e8c98a;
+      --blue: #1a4a7a;
+      --blue-light: #edf2fa;
+      --blue-border: #a8c0e0;
+      --font: 'DM Sans', system-ui, sans-serif;
+      --mono: 'DM Mono', monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { font-size: 16px; -webkit-font-smoothing: antialiased; }
+
+    body {
+      font-family: var(--font);
+      background: var(--white);
+      color: var(--black);
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    .site-header {
+      border-bottom: 1px solid var(--gray-200);
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 52px;
+    }
+    .site-logo {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--gray-600);
+      letter-spacing: .02em;
+      text-decoration: none;
+    }
+    .site-logo span { color: var(--black); }
+    .site-date {
+      font-size: 12px;
+      color: var(--gray-400);
+      font-family: var(--mono);
+    }
+
+    /* ── Alert bar ── */
+    .alert-bar {
+      background: var(--red);
+      color: #fff;
+      text-align: center;
+      padding: 10px 24px;
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.4;
+      letter-spacing: .01em;
+    }
+
+    /* ── Layout ── */
+    .page {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* ── Hero ── */
+    .hero { margin-bottom: 40px; }
+    .hero-eyebrow {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--gray-400);
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    .hero h1 {
+      font-size: clamp(24px, 5vw, 34px);
+      font-weight: 500;
+      line-height: 1.2;
+      letter-spacing: -.02em;
+      margin-bottom: 14px;
+      color: var(--black);
+    }
+    .hero p {
+      font-size: 15px;
+      color: var(--gray-600);
+      line-height: 1.65;
+      max-width: 560px;
+    }
+
+    /* ── Form ── */
+    .form-block { margin-bottom: 32px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+    .field-group { display: flex; flex-direction: column; gap: 5px; }
+    .field-label {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--gray-600);
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+    select, input[type="date"] {
+      font-family: var(--font);
+      font-size: 14px;
+      color: var(--black);
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: 8px;
+      padding: 10px 12px;
+      width: 100%;
+      appearance: none;
+      -webkit-appearance: none;
+      cursor: pointer;
+      transition: border-color .15s;
+    }
+    select:hover, input[type="date"]:hover { border-color: var(--gray-400); }
+    select:focus, input[type="date"]:focus {
+      outline: none;
+      border-color: var(--black);
+    }
+    .btn-submit {
+      font-family: var(--font);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--white);
+      background: var(--black);
+      border: none;
+      border-radius: 8px;
+      padding: 12px 24px;
+      width: 100%;
+      cursor: pointer;
+      letter-spacing: .01em;
+      transition: opacity .15s, transform .1s;
+    }
+    .btn-submit:hover { opacity: .85; }
+    .btn-submit:active { transform: scale(.99); }
+
+    /* ── Section label ── */
+    .section-label {
+      font-family: var(--mono);
+      font-size: 10px;
+      color: var(--gray-400);
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--gray-200);
+    }
+
+    /* ── Refund card ── */
+    .result-block { margin-bottom: 36px; }
+    .refund-card {
+      border: 1px solid var(--gray-200);
+      border-radius: 12px;
+      padding: 20px 22px;
+    }
+    .pill {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 500;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      padding: 3px 10px;
+      border-radius: 99px;
+      margin-bottom: 10px;
+    }
+    .pill-green { background: var(--green-light); color: var(--green); border: 1px solid var(--green-border); }
+    .pill-amber { background: var(--amber-light); color: var(--amber); border: 1px solid var(--amber-border); }
+    .pill-red   { background: var(--red-light);   color: var(--red);   border: 1px solid var(--red-border); }
+    .pill-blue  { background: var(--blue-light);  color: var(--blue);  border: 1px solid var(--blue-border); }
+
+    .refund-title {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--black);
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+    .refund-body {
+      font-size: 14px;
+      color: var(--gray-600);
+      line-height: 1.7;
+      margin-bottom: 14px;
+    }
+    .tip-row {
+      background: var(--gray-100);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 13px;
+      color: var(--gray-800);
+      line-height: 1.6;
+    }
+    .tip-row strong { color: var(--black); font-weight: 500; }
+
+    /* ── Script box ── */
+    .script-card {
+      border: 1px solid var(--gray-200);
+      border-radius: 12px;
+      overflow: hidden;
+      margin-top: 12px;
+    }
+    .script-header {
+      padding: 10px 16px;
+      background: var(--gray-100);
+      border-bottom: 1px solid var(--gray-200);
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--gray-600);
+      letter-spacing: .03em;
+    }
+    .script-body {
+      padding: 16px;
+      font-family: var(--mono);
+      font-size: 13px;
+      color: var(--gray-800);
+      line-height: 1.7;
+    }
+
+    /* ── Rescue fares ── */
+    .rescue-banner {
+      background: var(--green-light);
+      border: 1px solid var(--green-border);
+      border-radius: 8px;
+      padding: 12px 16px;
+      font-size: 13px;
+      color: var(--green);
+      line-height: 1.6;
+      margin-bottom: 14px;
+    }
+    .rescue-banner strong { font-weight: 500; }
+    .airline-list { display: flex; flex-direction: column; gap: 8px; margin-bottom: 14px; }
+    .airline-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border: 1px solid var(--gray-200);
+      border-radius: 10px;
+      padding: 14px 16px;
+      transition: border-color .15s;
+    }
+    .airline-row:hover { border-color: var(--gray-400); }
+    .al-name { font-size: 14px; font-weight: 500; color: var(--black); margin-bottom: 3px; }
+    .al-deal { font-size: 12px; color: var(--gray-600); line-height: 1.45; }
+    .al-right { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .al-price { font-size: 16px; font-weight: 500; color: var(--black); text-align: right; }
+    .al-note { font-size: 10px; color: var(--gray-400); font-family: var(--mono); }
+    .al-btn {
+      font-family: var(--font);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--black);
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: 7px;
+      padding: 7px 13px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background .12s, border-color .12s;
+    }
+    .al-btn:hover { background: var(--gray-100); border-color: var(--gray-400); }
+    .al-btn.primary {
+      background: var(--black);
+      color: var(--white);
+      border-color: var(--black);
+    }
+    .al-btn.primary:hover { opacity: .85; }
+
+    /* ── Search push ── */
+    .search-push {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .search-btn {
+      display: block;
+      text-align: center;
+      font-family: var(--font);
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--black);
+      background: var(--gray-100);
+      border: 1px solid var(--gray-200);
+      border-radius: 8px;
+      padding: 11px 14px;
+      text-decoration: none;
+      transition: background .12s, border-color .12s;
+    }
+    .search-btn:hover { background: var(--gray-200); }
+
+    /* ── Spirit official ── */
+    .official-card {
+      border: 1px solid var(--gray-200);
+      border-radius: 12px;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .official-title { font-size: 14px; font-weight: 500; color: var(--black); margin-bottom: 4px; }
+    .official-body { font-size: 13px; color: var(--gray-600); line-height: 1.55; }
+
+    /* ── Divider ── */
+    .divider { height: 1px; background: var(--gray-200); margin: 32px 0; }
+
+    /* ── Disclaimer ── */
+    .disclaimer {
+      font-size: 11px;
+      color: var(--gray-400);
+      line-height: 1.7;
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--gray-200);
+    }
+
+    /* ── Results hidden by default ── */
+    #results { display: none; }
+
+    /* ── Footer ── */
+    .site-footer {
+      border-top: 1px solid var(--gray-200);
+      padding: 20px 24px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--gray-400);
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 520px) {
+      .form-grid { grid-template-columns: 1fr; }
+      .search-push { grid-template-columns: 1fr; }
+      .official-card { flex-direction: column; align-items: flex-start; }
+      .al-right { flex-direction: column; align-items: flex-end; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-logo" href="/"><span>Stuck</span> on Spirit</a>
+  <span class="site-date">May 2, 2026</span>
+</header>
+
+<div class="alert-bar">
+  Spirit Airlines permanently ceased all operations at 3:00 AM ET on May 2, 2026. All flights canceled. Do not go to the airport.
+</div>
+
+<main class="page">
+
+  <div class="hero">
+    <div class="hero-eyebrow">Spirit Airlines Customer Guide</div>
+    <h1>Find your refund and rebook your flight</h1>
+    <p>Spirit confirmed automatic refunds for card payments but cannot help you rebook. Several airlines launched rescue fares this morning. Tell us about your trip and we'll show you exactly what to do.</p>
+  </div>
+
+  <div class="form-block">
+    <div class="form-grid">
+      <div class="field-group">
+        <label class="field-label" for="origin">Flying from</label>
+        <select id="origin">
+          <option value="">Origin airport...</option>
+          <option value="ATL">Atlanta (ATL)</option>
+          <option value="BOS">Boston (BOS)</option>
+          <option value="BWI">Baltimore (BWI)</option>
+          <option value="CLT">Charlotte (CLT)</option>
+          <option value="ORD">Chicago (ORD)</option>
+          <option value="DAL">Dallas (DAL)</option>
+          <option value="DEN">Denver (DEN)</option>
+          <option value="DTW">Detroit (DTW)</option>
+          <option value="FLL">Fort Lauderdale (FLL)</option>
+          <option value="IAH">Houston (IAH)</option>
+          <option value="LAS">Las Vegas (LAS)</option>
+          <option value="LAX">Los Angeles (LAX)</option>
+          <option value="MIA">Miami (MIA)</option>
+          <option value="MSP">Minneapolis (MSP)</option>
+          <option value="MSY">New Orleans (MSY)</option>
+          <option value="EWR">Newark (EWR)</option>
+          <option value="MCO">Orlando (MCO)</option>
+          <option value="PHL">Philadelphia (PHL)</option>
+          <option value="PHX">Phoenix (PHX)</option>
+          <option value="SJU">San Juan (SJU)</option>
+          <option value="other">Other city</option>
+        </select>
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="dest">Flying to</label>
+        <select id="dest">
+          <option value="">Destination airport...</option>
+          <option value="ATL">Atlanta (ATL)</option>
+          <option value="BOS">Boston (BOS)</option>
+          <option value="BWI">Baltimore (BWI)</option>
+          <option value="CLT">Charlotte (CLT)</option>
+          <option value="ORD">Chicago (ORD)</option>
+          <option value="DAL">Dallas (DAL)</option>
+          <option value="DEN">Denver (DEN)</option>
+          <option value="DTW">Detroit (DTW)</option>
+          <option value="FLL">Fort Lauderdale (FLL)</option>
+          <option value="IAH">Houston (IAH)</option>
+          <option value="LAS">Las Vegas (LAS)</option>
+          <option value="LAX">Los Angeles (LAX)</option>
+          <option value="MIA">Miami (MIA)</option>
+          <option value="MSP">Minneapolis (MSP)</option>
+          <option value="MSY">New Orleans (MSY)</option>
+          <option value="EWR">Newark (EWR)</option>
+          <option value="MCO">Orlando (MCO)</option>
+          <option value="PHL">Philadelphia (PHL)</option>
+          <option value="PHX">Phoenix (PHX)</option>
+          <option value="SJU">San Juan (SJU)</option>
+          <option value="other">Other city</option>
+        </select>
+      </div>
+    </div>
+    <div class="form-grid">
+      <div class="field-group">
+        <label class="field-label" for="flightDate">Your Spirit flight date</label>
+        <input type="date" id="flightDate" min="2026-05-02">
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="pay">How did you pay?</label>
+        <select id="pay">
+          <option value="">Payment method...</option>
+          <option value="cc">Credit card</option>
+          <option value="debit">Debit card</option>
+          <option value="agent">Travel agent / OTA</option>
+          <option value="paypal">PayPal</option>
+          <option value="voucher">Spirit voucher / credit</option>
+          <option value="points">Free Spirit points</option>
+          <option value="cash">Cash / gift card</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn-submit" onclick="run()">Show me what to do</button>
+  </div>
+
+  <div id="results">
+
+    <div class="result-block">
+      <div class="section-label">Your refund situation — per Spirit's official statement</div>
+      <div class="refund-card" id="refundCard"></div>
+      <div class="script-card" id="scriptCard"></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="result-block">
+      <div class="section-label" id="fareLabel">Rescue fares — announced today</div>
+      <div class="rescue-banner" id="rescueBanner"></div>
+      <div class="airline-list" id="airlineList"></div>
+      <div class="search-push" id="searchPush"></div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="result-block">
+      <div class="section-label">Spirit's official wind-down page</div>
+      <div class="official-card">
+        <div>
+          <div class="official-title">Check spirit.com for official refund guidance</div>
+          <div class="official-body">Spirit updated their website with wind-down information for passengers and vendors. The booking system is shut down but the refund guidance is live.</div>
+        </div>
+        <a class="al-btn primary" href="https://www.spirit.com" target="_blank" rel="noopener">Visit spirit.com →</a>
+      </div>
+    </div>
+
+    <div class="disclaimer" id="disclaimer"></div>
+
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  Stuck on Spirit · Built by <a href="https://coreorange.com" target="_blank" rel="noopener" style="color:var(--gray-400);text-decoration:underline;text-underline-offset:2px;">Core Orange Labs</a> · May 2, 2026
+</footer>
+
+<script>
+const airports = {
+  ATL:'Atlanta',BOS:'Boston',BWI:'Baltimore',CLT:'Charlotte',ORD:'Chicago',
+  DAL:'Dallas',DEN:'Denver',DTW:'Detroit',FLL:'Fort Lauderdale',IAH:'Houston',
+  LAS:'Las Vegas',LAX:'Los Angeles',MIA:'Miami',MSP:'Minneapolis',MSY:'New Orleans',
+  EWR:'Newark',MCO:'Orlando',PHL:'Philadelphia',PHX:'Phoenix',SJU:'San Juan',other:'your city'
+};
+
+const refundInfo = {
+  cc:{pill:'pill-green',label:'Automatic refund confirmed',title:'Spirit will refund you — your card issuer can too',body:'Spirit\'s official shutdown statement confirms automatic refunds for credit card purchases. You have two paths: wait for Spirit\'s processing (timeline unknown — 1.8 million seats are affected), or file a chargeback now with your card issuer under the Fair Credit Billing Act for "service not rendered." The chargeback is faster.',tip:'<strong>Do not cancel the charge yourself.</strong> Leave it on your statement so your issuer can see it as undelivered. Canceling it yourself may close your dispute rights.',script:'"I\'m calling to file a chargeback on a Spirit Airlines charge. Spirit permanently ceased operations May 2, 2026 and cannot deliver the flights I paid for. I\'d like to dispute this as service not rendered."'},
+  debit:{pill:'pill-green',label:'Automatic refund confirmed',title:'Debit covered — file a bank dispute too',body:'Spirit confirmed debit card holders receive automatic refunds. Protect yourself further by filing a Regulation E dispute with your bank. You have 60 days from your original transaction date. Keep your booking confirmation as evidence.',tip:'<strong>Your 60-day window started on the day you paid</strong>, not today. Call your bank now.',script:'"I\'d like to open a Regulation E dispute on a debit charge from Spirit Airlines. The airline permanently shut down May 2, 2026 and my flights were canceled. Service was not delivered."'},
+  agent:{pill:'pill-blue',label:'Contact your booking agent',title:'Your refund goes through whoever booked you',body:'Spirit\'s official statement is clear — if you booked through Expedia, Priceline, Orbitz, or a human travel agent, your refund goes to them directly, not Spirit. Contact your booking platform immediately with your Spirit confirmation number.',tip:'<strong>Screenshot your original Spirit booking confirmation</strong> before the Spirit website goes fully dark.',script:'Call your travel agent or OTA. Say: "I had a Spirit Airlines booking canceled due to their shutdown on May 2, 2026. I need to initiate a refund. My Spirit confirmation number is [your number]."'},
+  paypal:{pill:'pill-amber',label:'File PayPal buyer protection now',title:'Open a dispute as "Item Not Received"',body:'PayPal buyer protection covers service never delivered. Log into PayPal, find your Spirit transaction, open a dispute, and select "Item Not Received." Note that Spirit permanently ceased operations May 2, 2026. PayPal typically resolves airline shutdowns within 10 business days.',tip:'<strong>Do not withdraw from the dispute once opened.</strong> Keep your Spirit booking confirmation as evidence.',script:'Go to paypal.com/disputes → find the Spirit transaction → select "Item Not Received" → write: "Spirit Airlines permanently ceased all operations May 2, 2026. Service not delivered."'},
+  voucher:{pill:'pill-red',label:'Bankruptcy court — no quick resolution',title:'Vouchers go through the bankruptcy process',body:'Spirit\'s official statement is direct: voucher and credit refunds "will be determined at a later date through the bankruptcy process." Travel experts say the odds of full recovery are slim. You are an unsecured creditor behind Spirit\'s secured debt holders. File a claim when the court opens the process.',tip:'<strong>Screenshot your voucher balance and all Spirit emails now</strong> before the website goes fully offline.',script:'Monitor Spirit\'s bankruptcy docket (U.S. Bankruptcy Court, Delaware). When the court opens a creditor claims process, file your proof of claim with your voucher documentation.'},
+  points:{pill:'pill-red',label:'Almost certainly unrecoverable',title:'Free Spirit points go to the back of the line',body:'Spirit confirmed loyalty point refunds "will be determined through the bankruptcy process." Points sit at the very back of the creditor line and cannot be transferred to any other airline. File a bankruptcy claim for documentation, but experts advise treating these as lost.',tip:'<strong>Log into your Free Spirit account and screenshot your points balance and history right now</strong> before the portal goes dark.',script:'File a proof of claim in Spirit\'s bankruptcy case when the court opens the process. Your points balance screenshots are your primary evidence.'},
+  cash:{pill:'pill-red',label:'Bankruptcy court — long road',title:'Cash payments have no chargeback protection',body:'Cash and gift card payments have no consumer protection mechanism outside Spirit\'s bankruptcy process. Refunds "will be determined at a later date" per Spirit\'s statement. Past airline liquidations show unsecured passenger claims recovering pennies on the dollar after 12–24 months.',tip:'<strong>Gather every receipt and confirmation email from Spirit.</strong> This is your only documentation for the bankruptcy claim.',script:'File a proof of claim in Spirit\'s bankruptcy case (U.S. Bankruptcy Court, Delaware) when the court opens the process. Keep all payment receipts and booking confirmations.'}
+};
+
+const airlineRoutes = {
+  FLL:{JetBlue:true,Southwest:true,United:true,American:true,Frontier:true,Delta:false},
+  SJU:{JetBlue:true,United:true,American:true,Frontier:true,Delta:false,Southwest:false},
+  MCO:{JetBlue:true,Southwest:true,United:true,American:true,Frontier:true,Delta:true},
+  ATL:{Delta:true,Southwest:true,United:true,American:true,Frontier:true,JetBlue:false},
+  LAS:{Southwest:true,United:true,American:true,Frontier:true,Delta:true,JetBlue:true},
+  LAX:{Southwest:true,United:true,American:true,Delta:true,JetBlue:true,Frontier:true},
+  ORD:{United:true,American:true,Southwest:true,Delta:true,Frontier:true,JetBlue:false},
+  EWR:{United:true,JetBlue:true,American:true,Delta:true,Frontier:true,Southwest:false},
+  DTW:{Delta:true,United:true,American:true,Southwest:true,Frontier:false,JetBlue:false},
+  MSP:{Delta:true,United:true,American:true,Southwest:true,Frontier:true,JetBlue:false},
+  IAH:{United:true,Southwest:true,American:true,Delta:true,Frontier:true,JetBlue:false},
+  DAL:{Southwest:true,American:true,Frontier:true,United:false,Delta:false,JetBlue:false},
+  MIA:{American:true,JetBlue:true,United:true,Delta:true,Frontier:true,Southwest:false},
+  MSY:{Southwest:true,United:true,American:true,Delta:true,Frontier:true,JetBlue:false},
+  DEN:{United:true,Southwest:true,Frontier:true,American:true,Delta:true,JetBlue:true},
+  PHX:{Southwest:true,American:true,United:true,Delta:true,Frontier:true,JetBlue:false},
+  PHL:{American:true,Southwest:true,United:true,Delta:true,Frontier:true,JetBlue:true},
+  BWI:{Southwest:true,United:true,American:true,Delta:true,Frontier:true,JetBlue:true},
+  BOS:{JetBlue:true,American:true,United:true,Delta:true,Southwest:true,Frontier:true},
+  CLT:{American:true,Delta:true,United:true,Southwest:true,Frontier:true,JetBlue:false},
+  other:{United:true,American:true,Delta:true,Southwest:true,Frontier:true,JetBlue:true}
+};
+
+const airlineData = {
+  JetBlue:{deal:'$99 rescue fare with Spirit itinerary proof · travel through May 6 · call to book',price:'$99',note:'rescue fare',url:'https://www.jetblue.com',cta:'Call 1-800-JETBLUE',featured:true},
+  United:{deal:'Fares capped at $199 · enter Spirit confirmation at united.com/specialfares · May 2–16',price:'$199',note:'fare cap',url:'https://www.united.com/specialfares',cta:'Special fares →',featured:true},
+  American:{deal:'Main Cabin fare caps on Spirit nonstop routes · serves 70 of 72 Spirit airports',price:'Capped',note:'fares',url:'https://www.aa.com',cta:'Search →',featured:false},
+  Frontier:{deal:'Up to 50% off · code SAVENOW · 100+ Spirit routes · book by May 10',price:'50% off',note:'book by May 10',url:'https://www.flyfrontier.com',cta:'Use SAVENOW →',featured:false},
+  Delta:{deal:'Reduced fares and caps on high-volume Spirit overlap routes',price:'Capped',note:'fares',url:'https://www.delta.com',cta:'Search →',featured:false},
+  Southwest:{deal:'No change fees · flexible booking · strong on budget routes',price:'Flexible',note:'fares',url:'https://www.southwest.com',cta:'Search →',featured:false}
+};
+
+const urgencyMsg = {
+  today:'<strong>Your flight was today or tomorrow — rescue fares expire fast.</strong> JetBlue\'s $99 fare and United\'s $199 cap are time-sensitive. Call or book within hours.',
+  week:'<strong>Rescue fares are active this week.</strong> United\'s capped fares run through May 16. JetBlue\'s Blue Basic cap runs through May 8. Book today.',
+  month:'Standard rescue fares target May 2–16. Frontier\'s SAVENOW code (book by May 10) is your best budget option for later in May.',
+  future:'For June and beyond, rescue programs will have expired. Frontier is adding routes in former Spirit markets this summer. Prices should stabilize.'
+};
+
+function getWindow(dateStr) {
+  if (!dateStr) return 'future';
+  const diff = Math.floor((new Date(dateStr) - new Date('2026-05-02')) / 86400000);
+  if (diff <= 1) return 'today';
+  if (diff <= 6) return 'week';
+  if (diff <= 29) return 'month';
+  return 'future';
+}
+
+function buildKayak(orig, dest, dateStr) {
+  if (!orig || orig==='other' || !dest || dest==='other' || !dateStr) return 'https://www.kayak.com/flights';
+  const d = new Date(dateStr);
+  return `https://www.kayak.com/flights/${orig}-${dest}/${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+}
+
+function buildGoogle(orig, dest, dateStr) {
+  if (!orig || orig==='other' || !dest || dest==='other' || !dateStr) return 'https://flights.google.com';
+  const d = new Date(dateStr);
+  return `https://www.google.com/travel/flights/search?q=flights+from+${orig}+to+${dest}+on+${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+}
+
+function run() {
+  const orig = document.getElementById('origin').value;
+  const dest = document.getElementById('dest').value;
+  const dateStr = document.getElementById('flightDate').value;
+  const pay = document.getElementById('pay').value;
+  if (!orig || !dest || !pay) { alert('Please fill in origin, destination, and payment method.'); return; }
+
+  const ri = refundInfo[pay];
+  const win = getWindow(dateStr);
+  const origLabel = airports[orig] || orig;
+  const destLabel = airports[dest] || dest;
+  const routeServed = airlineRoutes[orig] || airlineRoutes['other'];
+  const hasRoute = orig !== 'other' && dest !== 'other' && dateStr;
+  const routeLabel = hasRoute ? `${origLabel} → ${destLabel}` : 'your route';
+
+  document.getElementById('refundCard').innerHTML = `
+    <span class="pill ${ri.pill}">${ri.label}</span>
+    <div class="refund-title">${ri.title}</div>
+    <div class="refund-body">${ri.body}</div>
+    <div class="tip-row">${ri.tip}</div>
+  `;
+
+  document.getElementById('scriptCard').innerHTML = `
+    <div class="script-header">What to say when you call</div>
+    <div class="script-body">${ri.script}</div>
+  `;
+
+  document.getElementById('fareLabel').textContent = hasRoute
+    ? `Rescue fares — ${routeLabel}`
+    : 'Rescue fares — announced today';
+
+  document.getElementById('rescueBanner').innerHTML = urgencyMsg[win];
+
+  const featured = [], standard = [];
+  Object.entries(airlineData).forEach(([name, a]) => {
+    if (routeServed[name]) (a.featured ? featured : standard).push([name, a]);
+  });
+  document.getElementById('airlineList').innerHTML = [...featured, ...standard].map(([name, a]) => `
+    <div class="airline-row">
+      <div>
+        <div class="al-name">${name}</div>
+        <div class="al-deal">${a.deal}</div>
+      </div>
+      <div class="al-right">
+        <div style="text-align:right">
+          <div class="al-price">${a.price}</div>
+          <div class="al-note">${a.note}</div>
+        </div>
+        <a class="al-btn${a.featured?' primary':''}" href="${a.url}" target="_blank" rel="noopener">${a.cta}</a>
+      </div>
+    </div>`).join('');
+
+  document.getElementById('searchPush').innerHTML = `
+    <a class="search-btn" href="${buildKayak(orig,dest,dateStr)}" target="_blank" rel="noopener">Search ${routeLabel} on Kayak →</a>
+    <a class="search-btn" href="${buildGoogle(orig,dest,dateStr)}" target="_blank" rel="noopener">Search on Google Flights →</a>
+  `;
+
+  document.getElementById('disclaimer').textContent = `Refund guidance reflects Spirit's official May 2, 2026 shutdown statement. Rescue fare details reflect airline announcements made today — terms and seat availability change by the hour. Visit each airline's site for live pricing. Affiliate links may earn a small commission at no cost to you.`;
+
+  const r = document.getElementById('results');
+  r.style.display = 'block';
+  r.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+</script>
+
+</body>
+</html>
